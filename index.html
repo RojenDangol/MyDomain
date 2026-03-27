@@ -1,0 +1,358 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Rojen Dangol — .NET Developer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Clash+Display:wght@400;500;600;700&family=Cabinet+Grotesk:wght@300;400;500;700&family=JetBrains+Mono:wght@300;400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Cursor -->
+  <div class="cursor" id="cursor"></div>
+  <div class="cursor-trail" id="cursorTrail"></div>
+
+  <!-- Background canvas -->
+  <canvas id="bgCanvas"></canvas>
+
+  <!-- NAV -->
+  <nav id="navbar">
+    <a href="#hero" class="logo">RD<span class="dot">.</span></a>
+    <ul class="nav-links">
+      <li><a href="#about">About</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#experience">Experience</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#education">Education</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <button class="hamburger" id="hamburger" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <!-- Mobile menu -->
+  <div class="mobile-menu" id="mobileMenu">
+    <ul>
+      <li><a href="#about" class="mob-link">About</a></li>
+      <li><a href="#skills" class="mob-link">Skills</a></li>
+      <li><a href="#experience" class="mob-link">Experience</a></li>
+      <li><a href="#projects" class="mob-link">Projects</a></li>
+      <li><a href="#education" class="mob-link">Education</a></li>
+      <li><a href="#contact" class="mob-link">Contact</a></li>
+    </ul>
+  </div>
+
+  <!-- HERO -->
+  <section id="hero">
+    <div class="hero-inner">
+      <div class="hero-eyebrow">
+        <span class="status-dot"></span>
+        <span>Open to opportunities · Kathmandu, Nepal</span>
+      </div>
+      <h1 class="hero-name">
+        <span class="name-line" data-delay="0">Rojen</span>
+        <span class="name-line outline" data-delay="150">Dangol</span>
+      </h1>
+      <div class="hero-role">
+        <span class="role-label">&lt;</span>
+        <span class="typed-text" id="typedText"></span>
+        <span class="role-cursor">_</span>
+        <span class="role-label">/&gt;</span>
+      </div>
+      <p class="hero-desc">
+        Building robust, scalable .NET applications with a passion for clean architecture
+        and elegant back-end systems.
+      </p>
+      <div class="hero-actions">
+        <a href="#projects" class="btn-cta">View My Work</a>
+        <a href="#contact" class="btn-ghost">Let's Connect</a>
+      </div>
+    </div>
+    <div class="hero-side">
+      <div class="code-card">
+        <div class="code-card-header">
+          <span class="dot red"></span><span class="dot yellow"></span><span class="dot green"></span>
+          <span class="code-file">rojen.cs</span>
+        </div>
+        <pre class="code-body"><span class="c-keyword">public class</span> <span class="c-class">Developer</span>
+{
+  <span class="c-keyword">public string</span> Name <span class="c-op">=</span> <span class="c-str">"Rojen Dangol"</span>;
+  <span class="c-keyword">public string</span> Role <span class="c-op">=</span> <span class="c-str">".NET Developer"</span>;
+  <span class="c-keyword">public int</span> Experience <span class="c-op">=</span> <span class="c-num">7</span>; <span class="c-comment">// months</span>
+  <span class="c-keyword">public bool</span> Available <span class="c-op">=</span> <span class="c-bool">true</span>;
+
+  <span class="c-keyword">public string</span>[] Skills <span class="c-op">=</span> {
+    <span class="c-str">"C#"</span>, <span class="c-str">"ASP.NET Core"</span>,
+    <span class="c-str">"SQL Server"</span>, <span class="c-str">"REST APIs"</span>
+  };
+}</pre>
+      </div>
+      <div class="hero-stats">
+        <div class="stat-pill">
+          <span class="stat-n">7</span>
+          <span class="stat-l">Mo. Exp</span>
+        </div>
+        <div class="stat-pill">
+          <span class="stat-n">BIM</span>
+          <span class="stat-l">Graduate</span>
+        </div>
+        <div class="stat-pill">
+          <span class="stat-n">.NET</span>
+          <span class="stat-l">Specialist</span>
+        </div>
+      </div>
+    </div>
+    <a href="#about" class="scroll-hint">
+      <span>Scroll</span>
+      <span class="scroll-arrow">↓</span>
+    </a>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about" class="section-wrap">
+    <div class="sec-label reveal">01 / About</div>
+    <div class="about-grid">
+      <div class="about-visual reveal">
+        <div class="avatar-frame">
+          <div class="avatar-inner">
+            <img src="images/me.jpg" alt="Rojen Dangol" class="avatar-img" >
+          </div>
+          <div class="avatar-ring"></div>
+          <div class="avatar-badge">.NET</div>
+        </div>
+      </div>
+      <div class="about-content reveal reveal-delay-1">
+        <h2 class="sec-title">Who Am I?</h2>
+        <p>I'm <strong>Rojen Dangol</strong>, a .NET developer from Kathmandu, Nepal. With 7 months of hands-on experience, I build clean, maintainable, and scalable back-end systems using the Microsoft .NET ecosystem.</p>
+        <p>I hold a Bachelor's degree in <strong>Information and Management (BIM)</strong>, which gives me a unique edge — blending technical depth with business thinking.</p>
+        <p>I'm driven by the goal of writing code that not only works, but works <em>elegantly</em>. Always learning, always building.</p>
+        <div class="about-chips">
+          <span class="chip">C# enthusiast</span>
+          <span class="chip">Backend focused</span>
+          <span class="chip">Kathmandu, Nepal</span>
+          <span class="chip">BIM Graduate</span>
+          <span class="chip">Quick learner</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section id="skills" class="section-wrap">
+    <div class="sec-label reveal">02 / Skills</div>
+    <h2 class="sec-title reveal">Technical Arsenal</h2>
+    <div class="skills-grid">
+      <div class="skill-block reveal">
+        <div class="skill-block-title">
+          <span class="sb-icon">◈</span> Core Languages
+        </div>
+        <div class="skill-tags">
+          <span class="stag primary">C#</span>
+          <span class="stag primary">SQL</span>
+          <span class="stag">HTML</span>
+          <span class="stag">CSS</span>
+          <span class="stag">JavaScript</span>
+        </div>
+      </div>
+      <div class="skill-block reveal reveal-delay-1">
+        <div class="skill-block-title">
+          <span class="sb-icon">◉</span> Frameworks & Libraries
+        </div>
+        <div class="skill-tags">
+          <span class="stag primary">ASP.NET Core</span>
+          <span class="stag primary">Entity Framework</span>
+          <span class="stag">.NET MVC</span>
+          <span class="stag">Razor Pages</span>
+        </div>
+      </div>
+      <div class="skill-block reveal reveal-delay-2">
+        <div class="skill-block-title">
+          <span class="sb-icon">◇</span> Databases & Tools
+        </div>
+        <div class="skill-tags">
+          <span class="stag primary">SQL Server</span>
+          <span class="stag">MySQL</span>
+          <span class="stag">Git</span>
+          <span class="stag">Visual Studio</span>
+          <span class="stag">VS Code</span>
+          <span class="stag">Postman</span>
+        </div>
+      </div>
+      <div class="skill-block reveal reveal-delay-3">
+        <div class="skill-block-title">
+          <span class="sb-icon">○</span> Concepts & Practices
+        </div>
+        <div class="skill-tags">
+          <span class="stag primary">REST APIs</span>
+          <span class="stag">OOP</span>
+          <span class="stag">MVC Pattern</span>
+          <span class="stag">CRUD Operations</span>
+          <span class="stag">Clean Code</span>
+          <span class="stag">Agile</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- EXPERIENCE -->
+  <section id="experience" class="section-wrap">
+    <div class="sec-label reveal">03 / Experience</div>
+    <h2 class="sec-title reveal">Work History</h2>
+    <div class="timeline">
+      <div class="tl-item reveal">
+        <div class="tl-left">
+          <div class="tl-period">2025 — Present</div>
+          <div class="tl-dot"></div>
+        </div>
+        <div class="tl-right">
+          <div class="tl-role">.NET Developer</div>
+          <div class="tl-company">[Your Company Name] · Kathmandu, Nepal</div>
+          <div class="tl-desc">
+            <ul>
+              <li>Developed and maintained web applications using ASP.NET Core and C#</li>
+              <li>Built and consumed RESTful APIs for internal and client-facing services</li>
+              <li>Worked with SQL Server for database design, queries, and optimization</li>
+              <li>Collaborated with team members using Git for version control and code review</li>
+              <li>Implemented MVC patterns and Entity Framework for clean data access</li>
+            </ul>
+          </div>
+          <div class="tl-techs">
+            <span class="ttech">C#</span>
+            <span class="ttech">ASP.NET Core</span>
+            <span class="ttech">SQL Server</span>
+            <span class="ttech">Entity Framework</span>
+            <span class="ttech">Git</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section id="projects" class="section-wrap">
+    <div class="sec-label reveal">04 / Projects</div>
+    <h2 class="sec-title reveal">Things I've Built</h2>
+    <div class="projects-grid">
+      <div class="proj-card reveal">
+        <div class="proj-number">001</div>
+        <div class="proj-body">
+          <h3 class="proj-title">Student Management System</h3>
+          <p class="proj-desc">A full-featured student record management web app built with ASP.NET Core MVC. Features CRUD operations, role-based access, and SQL Server integration.</p>
+          <div class="proj-tags">
+            <span>ASP.NET Core</span>
+            <span>C#</span>
+            <span>SQL Server</span>
+            <span>MVC</span>
+          </div>
+        </div>
+        <div class="proj-footer">
+          <a href="#" class="proj-link">View Project ↗</a>
+        </div>
+      </div>
+      <div class="proj-card reveal reveal-delay-1">
+        <div class="proj-number">002</div>
+        <div class="proj-body">
+          <h3 class="proj-title">REST API — Inventory</h3>
+          <p class="proj-desc">A RESTful API for inventory management with JWT authentication, Entity Framework Core ORM, and clean repository pattern architecture.</p>
+          <div class="proj-tags">
+            <span>ASP.NET Core</span>
+            <span>Web API</span>
+            <span>JWT</span>
+            <span>EF Core</span>
+          </div>
+        </div>
+        <div class="proj-footer">
+          <a href="#" class="proj-link">View Project ↗</a>
+        </div>
+      </div>
+      <div class="proj-card reveal reveal-delay-2">
+        <div class="proj-number">003</div>
+        <div class="proj-body">
+          <h3 class="proj-title">Personal Finance Tracker</h3>
+          <p class="proj-desc">A web app to track income and expenses with monthly reports. Built with Razor Pages and SQL Server, featuring chart visualizations using Chart.js.</p>
+          <div class="proj-tags">
+            <span>Razor Pages</span>
+            <span>C#</span>
+            <span>SQL Server</span>
+            <span>Chart.js</span>
+          </div>
+        </div>
+        <div class="proj-footer">
+          <a href="#" class="proj-link">View Project ↗</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- EDUCATION -->
+  <section id="education" class="section-wrap">
+    <div class="sec-label reveal">05 / Education</div>
+    <h2 class="sec-title reveal">Academic Background</h2>
+    <div class="edu-list">
+      <div class="edu-item reveal">
+        <div class="edu-year">2020 — 2024</div>
+        <div class="edu-details">
+          <div class="edu-degree">Bachelor of Information Management (BIM)</div>
+          <div class="edu-school">[Your University Name] · Kathmandu, Nepal</div>
+          <p class="edu-note">Four-year program covering software development, database management, business IT, and management information systems.</p>
+          <div class="edu-highlights">
+            <span>Software Development</span>
+            <span>Database Systems</span>
+            <span>Business IT</span>
+            <span>Web Technology</span>
+            <span>MIS</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="section-wrap">
+    <div class="sec-label reveal">06 / Contact</div>
+    <div class="contact-box reveal">
+      <div class="contact-bg-text">HELLO</div>
+      <div class="contact-content">
+        <h2 class="contact-title">Let's Work<br><span>Together</span></h2>
+        <p class="contact-sub">I'm actively looking for new opportunities. Whether it's a job, freelance project, or just a chat about .NET — reach out!</p>
+        <div class="contact-methods">
+          <a href="mailto:rojen@example.com" class="c-method">
+            <span class="c-icon">✉</span>
+            <div>
+              <div class="c-label">Email</div>
+              <div class="c-value">rojendangol44@gmail.com</div>
+            </div>
+          </a>
+          <a href="https://linkedin.com" target="_blank" class="c-method">
+            <span class="c-icon">in</span>
+            <div>
+              <div class="c-label">LinkedIn</div>
+              <div class="c-value">linkedin.com/in/rojendangol</div>
+            </div>
+          </a>
+          <a href="https://github.com" target="_blank" class="c-method">
+            <span class="c-icon">⌥</span>
+            <div>
+              <div class="c-label">GitHub</div>
+              <div class="c-value">github.com/RojenDangol</div>
+            </div>
+          </a>
+        </div>
+        <a href="#" class="btn-cta" style="margin-top:2.5rem;display:inline-flex;">↓ Download CV</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <span>© 2026 Rojen Dangol</span>
+    <span class="footer-mid">Designed & Built with passion</span>
+    <span>Kathmandu, Nepal</span>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
